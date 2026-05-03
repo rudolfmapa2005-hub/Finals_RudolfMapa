@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio - Gallery</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="gallery3.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">Portfolio</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+    </ul>
+
+    <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+    </div>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</nav>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <h1>school activities</h1>
+
+
+    <div class="gallery-grid">
+
+        <div class="item"><img src="pictures/16.jpeg" alt=""></div>
+        <div class="item"><img src="pictures/17.jpeg" alt=""></div>
+   
+      
+
+    </div>
+
+    <div class="pagination">
+        <a href="gallery3.html">←</a>
+        <a href="gallery.html">1</a>
+        <a href="gallery2.html">2</a>
+        
+        <a href="gallery3.html">3</a>
+        <a class="active" href="gallery4.html">4</a>
+        <a class="disabled">→</a>
+    </div>
+</section>
+
+<!-- SCRIPT -->
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Biography</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">Portfolio</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="skills.html">Skills</a></li>
+    </ul>
+
+    <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+    </div>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</nav>
+
+<section class="about-container">
+
+  <div class="about-text">
+    <h1>Brief Biography</h1>
+    <p>
+I’m from Angeles City, Pampanga, and I’m currently pursuing a Bachelor of Science in Office Administration at Clark College of Science and Technology. Alongside my studies, I’m also gaining real-world work experience as a crew member at Jollibee, where I handle customer service, food preparation support, and day-to-day restaurant operations in a fast-paced environment.
+<br> <br>
+In addition to my regular job, I also take on part-time gigs as a photographer’s assistant. This allows me to be involved in creative work, helping with on-site shoots, assisting with equipment setup, and supporting the photographer in capturing events and portraits. Balancing school, work, and side gigs has helped me develop strong time management skills, adaptability, and a solid work ethic.
+<br><br>
+Overall, I’m someone who values both education and hands-on experience, and I’m continuously working on improving my skills in administration, customer service, and creative production while building experience for future career opportunities.
+    </p>
+
+    <div class="pagination">
+      <a class="active" href="about1.html">1</a>
+      <a href="about2.html">2</a>
+      <a href="about3.html">3</a>
+    </div>
+  </div>
+
+  <div class="about-image">
+    <img src="pictures/b.jpeg" alt="Profile">
+  </div>
+
+</section>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

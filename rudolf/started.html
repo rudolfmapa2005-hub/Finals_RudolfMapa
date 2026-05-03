@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="started.css">
+</head>
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Portfolio
+        </div>
+
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery </a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">skills</a></li>
+        
+
+        </ul>
+
+
+        <div class="social-icons">
+
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-tiktok"></i>
+
+        </div>
+
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+
+    <div class="container-wrapper">
+
+    <!-- GALLERY -->
+    <div class="box">
+        <h2>Gallery</h2>
+        <p>Show your photos or projects here.</p>
+        <a href="gallery.html" class="hero-btn">
+    Open Gallery
+    <i class="fa-solid fa-angle-right"></i>
+</a>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="box href=about">
+        <h2>About</h2>
+        <p>Write something about yourself.</p>
+         <a href="about.html" class="hero-btn">
+    Open About
+    <i class="fa-solid fa-angle-right"></i>
+</a>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="box">
+        <h2>Skills</h2>
+        <p>List your skills here.</p>
+        <a href="skills.html" class="hero-btn">
+    Open Skills
+    <i class="fa-solid fa-angle-right"></i>
+</a>
+    </div>
+
+</div>
+
+
+
+  
+
+
+<script>
+
+function toggleMenu(){
+    document.getElementById("navLinks")
+    .classList.toggle("show");
+}
+
+</script>
+
+
+</body>
+</html>

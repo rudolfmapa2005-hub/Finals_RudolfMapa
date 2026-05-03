@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Portfolio</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="skills.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">Portfolio</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="skills.html">Skills</a></li>
+    </ul>
+
+    <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+    </div>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</nav>
+
+
+<!-- SKILLS SECTION -->
+<section class="skills-section">
+
+    <div class="skills-container">
+
+        <!-- IMAGE -->
+        <div class="skills-img">
+            <img src="pictures/g.jpeg" alt="Photographer Assistant">
+        </div>
+
+        <!-- TEXT -->
+        <div class="skills-text">
+
+            <h1>My Skills & Experience</h1>
+
+            <p>
+                Alongside my studies, I work part-time as a photographer’s assistant, where I help support a wide range of photo shoots in both studio and on-location settings. My responsibilities include managing and organizing equipment, setting up and adjusting lighting based on the desired mood or concept, and ensuring that everything is prepared efficiently before and during each shoot.
+            </p>
+
+            <p>
+                I also handle the safe transfer and backup of digital files, making sure that no images are lost and that everything is properly organized for post-production.
+            </p>
+
+            <p>
+                The role requires strong attention to detail and the ability to anticipate the needs of the photographer and the shoot itself. I’ve learned to adapt quickly, solve problems on the spot, and stay calm under pressure when things move fast.
+            </p>
+
+            <p>
+                Most importantly, this experience has deepened my appreciation for visual storytelling and strengthened both my technical understanding and creative eye.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JS -->
+<script>
+function toggleMenu(){
+    document.getElementById("navLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

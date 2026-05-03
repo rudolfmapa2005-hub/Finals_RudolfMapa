@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Education</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="about2.css">
+</head>
+
+<body>
+
+<!-- NAVBAR (FULL COPY FROM YOUR BASE) -->
+<nav class="navbar">
+  <div class="logo"> Portfolio </div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery </a></li>
+    <li><a href="about1.html">About</a></li>
+    <li><a href="skills.html">skills</a></li>
+  </ul>
+
+  <div class="social-icons">
+    <i class="fab fa-facebook"></i>
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-tiktok"></i>
+  </div>
+
+  <div class="menu-btn" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<section class="about-container">
+
+  <div class="about-text">
+    <h1>Educational Background</h1>
+    <p>
+     I am an alumni of Gueco Balibago Elementary School and Rafael L. Lazatin Memorial High School, where I built my early academic foundation and developed important values that continue to guide me today. During my years in both schools, I gained essential knowledge across different subjects while also learning discipline, responsibility, and perseverance. These experiences helped me develop strong study habits and a solid understanding of the importance of education in achieving personal and professional goals.
+<br><br>
+Outside of work and school, I spend my time focusing on personal interests, rest, and activities that help me recharge and maintain balance in my daily life.
+    </p>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <a href="about.html">1</a>
+      <a class="active" href="about2.html">2</a>
+      <a href="about3.html">3</a>
+    </div>
+  </div>
+
+  <div class="about-image">
+    <img src="pictures/c.jpeg" alt="Profile">
+  </div>
+
+</section>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
